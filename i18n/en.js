@@ -50,7 +50,7 @@ window.I18N_EN = {
   // ---- index.html: about ----
   "aboutTitle": "About Me",
   "aboutText": "I am a passionate <strong>Data Analyst</strong> with a Bachelor's Degree in Computer Science, specializing in data cleaning, analysis, and visualization. I am building hands-on experience through <strong>end-to-end personal projects</strong>, working with tools like Excel, SQL, Power BI, and Python to help organizations make <span class=\"blue\">data-driven decisions.</span>",
-  "aboutMission": "I want Somali organizations, from telecom companies to humanitarian programmes, to make decisions based on evidence, not guesses.",
+  "aboutMission": "I help businesses and organizations turn their data into clear dashboards and reports they can use every day.",
 
   // ---- index.html: skills ----
   "skillsTitle": "Skills",

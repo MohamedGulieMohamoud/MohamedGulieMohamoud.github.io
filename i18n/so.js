@@ -50,7 +50,7 @@ window.I18N_SO = {
   // ---- index.html: about ----
   "aboutTitle": "Igu Saabsan Aniga",
   "aboutText": "Waxaan ahay <strong>Falanqeeye Xogta</strong> oo aad u jecel shaqadiisa, haystana Shahaadada Koowaad ee Jaamacadda ee Cilmiga Kumbuyuutarka, kuna takhasusay nadiifinta xogta (data cleaning), falanqaynta, iyo sawir-ka-bixinta xogta. Waxaan khibrad gacanta lagu qabto ka dhisayaa <strong>mashaariic gaar ah oo dhammaystiran (end-to-end)</strong>, anigoo adeegsanaya qalab ay ka mid yihiin Excel, SQL, Power BI, iyo Python si aan ururrada uga caawiyo inay gaaraan <span class=\"blue\">go'aanno xog ku salaysan.</span>",
-  "aboutMission": "Waxaan rabaa in hay'adaha iyo shirkadaha Soomaaliyeed, laga bilaabo shirkadaha isgaarsiinta ilaa barnaamijyada gargaarka bini'aadantinimo, ay go'aannadooda ku saleeyaan xaqiiqo iyo caddayn, halkii ay ka noqon lahaayeen malo-awaal.",
+  "aboutMission": "Waxaan shirkadaha iyo hay'adaha ka caawiyaa inay xogtooda u beddelaan dashboard-yo iyo warbixinno cadcad oo ay maalin walba si fudud u isticmaali karaan.",
 
   // ---- index.html: skills ----
   "skillsTitle": "Xirfadaha",
